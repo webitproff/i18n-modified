@@ -286,6 +286,26 @@ The plugin works with the `page` module. Support for other modules may be absent
 
 i18n modified is a powerful tool for creating multilingual sites on Cotonti. It combines a language switcher, structure translation, page translation, support for additional fields, SEO tags, and integration with tags and trashcan. Flexible settings allow it to be adapted to different scenarios. The administrative interface gives full control over translations. The rights system differentiates access. Logging and messages help track changes. All this makes the plugin suitable for serious multilingual projects where not only interface strings are important, but also full content translation.
 
+
+___  
+> 
+> 
+> ### [Hosting that just works](https://beget.com/p1479352/hosting/virtual)  
+>   
+> **Dependable hosting for all your websites. Simple, hassle-free, and built to keep things running smoothly.**  
+> Get priority support with my projects when you sign up using my referral link.  
+>   
+>  <a href="https://beget.com/p1479352/hosting/virtual" rel="nofollow"><img width="57" height="57" alt="apple-touch-icon-57x57-precomposed" src="https://github.com/user-attachments/assets/24feef57-0fb1-4707-86e2-355c79af6e30" /></a>   
+>   
+>   
+> ### [Хостинг, который просто работает](https://beget.com/p1479352/hosting/virtual)  
+> **Готов для гарантированной работы любых ваших сайтов без танцев с бубном!**   
+>   Зарегистрируйтесь по моей ссылке и получите приоритетную поддержку при работе с моими разработками, и не только с ними.
+>   
+___ 
+
+
+
 [Русский: i18n modified - Модифицированный плагин мультиязычности для Cotonti](https://abuyfile.com/en/market/cotonti/plugs/i18n-modified) 
 
 [Cotonti: Локализация и мультиязычность сайта](https://abuyfile.com/ru/forums/cotonti/lang-localiz) 
